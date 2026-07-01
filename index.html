@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MovieFlix — 인기 영화</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header">
+    <div class="header__inner">
+      <a href="#" class="logo">MOVIEFLIX</a>
+      <nav class="nav">
+        <a href="#" class="nav__link nav__link--active">홈</a>
+        <a href="#" class="nav__link">영화</a>
+        <a href="#" class="nav__link">인기</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="hero">
+      <div class="hero__overlay"></div>
+      <div class="hero__content">
+        <span class="hero__badge">#1 인기 영화</span>
+        <p class="hero__as-of" id="hero-as-of"></p>
+        <h1 class="hero__title" id="hero-title">로딩 중...</h1>
+        <p class="hero__genres" id="hero-genres"></p>
+        <p class="hero__runtime" id="hero-runtime"></p>
+        <p class="hero__release-date" id="hero-release-date"></p>
+        <p class="hero__overview" id="hero-overview"></p>
+      </div>
+    </section>
+
+    <section class="movies">
+      <div class="movies__header">
+        <h2 class="movies__title">지금 뜨는 인기 영화</h2>
+        <p class="movies__subtitle">TMDB 인기 차트 기준</p>
+      </div>
+
+      <div class="movies__grid" id="movies-grid">
+        <div class="loading" id="loading">
+          <div class="loading__spinner"></div>
+          <p>영화를 불러오는 중...</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Powered by <a href="https://www.themoviedb.org/" target="_blank" rel="noopener">The Movie Database (TMDB)</a></p>
+  </footer>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
