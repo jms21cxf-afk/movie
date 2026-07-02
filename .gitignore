@@ -1,2 +1,4 @@
 # API 키가 들어 있는 파일 — GitHub에 올리지 않음
 config.js
+.env
+.env.local
